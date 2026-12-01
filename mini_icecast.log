@@ -1,0 +1,376 @@
+=====================================================
+ Mini Icecast Server is LIVE!
+ Port: 8000 | Max listeners/mount: 200
+ Per-IP rate limit: 60 conns / 10s
+ Source reconnect cooldown: 1.5s | Source auth: enabled
+=====================================================
+[SERVER] Source connected on mountpoint: /vrnom.mp3_autodj ...
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 2
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 2
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Source connected on mountpoint: /radio_031624.mp3_autodj ...
+[SERVER] Listener connected (127.0.0.1) on /radio_031624.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Source disconnected from /radio_031624.mp3_autodj.
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Source disconnected from /vrnom.mp3_autodj.
+[SERVER] Source connected on mountpoint: /vrnom.mp3_autodj ...
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+=====================================================
+ Mini Icecast Server is LIVE!
+ Port: 8000 | Max listeners/mount: 200
+ Per-IP rate limit: 60 conns / 10s
+ Source reconnect cooldown: 1.5s | Source auth: enabled
+=====================================================
+[SERVER] Source connected on mountpoint: /vrnom.mp3_autodj ...
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+=====================================================
+ Mini Icecast Server is LIVE!
+ Port: 8000 | Max listeners/mount: 200
+ Per-IP rate limit: 60 conns / 10s
+ Source reconnect cooldown: 1.5s | Source auth: enabled
+=====================================================
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Source connected on mountpoint: /vrnom.mp3_autodj ...
+=====================================================
+ Mini Icecast Server is LIVE!
+ Port: 8000 | Max listeners/mount: 200
+ Per-IP rate limit: 60 conns / 10s
+ Source reconnect cooldown: 1.5s | Source auth: enabled
+=====================================================
+[SERVER] Source connected on mountpoint: /vrnom.mp3_autodj ...
+=====================================================
+ Mini Icecast Server is LIVE!
+ Port: 8000 | Max listeners/mount: 200
+ Per-IP rate limit: 60 conns / 10s
+ Source reconnect cooldown: 1.5s | Source auth: enabled
+=====================================================
+[SERVER] Source connected on mountpoint: /vrnom.mp3_autodj ...
+=====================================================
+ Mini Icecast Server is LIVE!
+ Port: 8000 | Max listeners/mount: 200
+ Per-IP rate limit: 60 conns / 10s
+ Source reconnect cooldown: 1.5s | Source auth: enabled
+=====================================================
+[SERVER] Source connected on mountpoint: /vrnom.mp3_autodj ...
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 2
+[SERVER] Listener connected (127.0.0.1) on /radio_051345.mp3 | Active listeners: 1
+[SERVER] Source connected on mountpoint: /radio_051345.mp3_autodj ...
+[SERVER] Listener connected (127.0.0.1) on /radio_051345.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /radio_051345.mp3 | Active listeners: 2
+[SERVER] Listener connected (127.0.0.1) on /radio_051345.mp3 | Active listeners: 2
+[SERVER] Source disconnected from /radio_051345.mp3_autodj.
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 2
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 2
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 2
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 3
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 3
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 4
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 4
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 5
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 5
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 2
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /radio_21686a.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /radio_21686a.mp3 | Active listeners: 2
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /radio_21686a.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /radio_21686a.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /radio_21686a.mp3 | Active listeners: 2
+=====================================================
+ Mini Icecast Server is LIVE!
+ Port: 8000 | Max listeners/mount: 200
+ Per-IP rate limit: 60 conns / 10s
+ Source reconnect cooldown: 1.5s | Source auth: enabled
+=====================================================
+[SERVER] Source connected on mountpoint: /vrnom.mp3_autodj ...
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /radio_7e3eb6.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /radio_21686a.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /radio_7e3eb6.mp3 | Active listeners: 2
+[SERVER] Listener connected (127.0.0.1) on /radio_21686a.mp3 | Active listeners: 2
+[SERVER] Listener connected (127.0.0.1) on /radio_21686a.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /radio_7e3eb6.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /radio_21686a.mp3 | Active listeners: 2
+[SERVER] Listener connected (127.0.0.1) on /radio_7e3eb6.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /radio_7e3eb6.mp3 | Active listeners: 1
+=====================================================
+ Mini Icecast Server is LIVE!
+ Port: 8000 | Max listeners/mount: 200
+ Per-IP rate limit: 60 conns / 10s
+ Source reconnect cooldown: 1.5s | Source auth: enabled
+=====================================================
+[SERVER] Source connected on mountpoint: /vrnom.mp3_autodj ...
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Source connected on mountpoint: /ram_bollywood_fm.mp3_autodj ...
+[SERVER] Listener connected (127.0.0.1) on /ram_bollywood_fm.mp3 | Active listeners: 1
+[SERVER] Source disconnected from /ram_bollywood_fm.mp3_autodj.
+[SERVER] Source connected on mountpoint: /venom.mp3_autodj ...
+[SERVER] Listener connected (127.0.0.1) on /venom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+=====================================================
+ Mini Icecast Server is LIVE!
+ Port: 8000 | Max listeners/mount: 200
+ Per-IP rate limit: 60 conns / 10s
+ Source reconnect cooldown: 1.5s | Source auth: enabled
+=====================================================
+[SERVER] Source connected on mountpoint: /vrnom.mp3_autodj ...
+[SERVER] Source connected on mountpoint: /venom.mp3_autodj ...
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /venom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /venom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+=====================================================
+ Mini Icecast Server is LIVE!
+ Port: 8000 | Max listeners/mount: 200
+ Per-IP rate limit: 60 conns / 10s
+ Source reconnect cooldown: 1.5s | Source auth: enabled
+=====================================================
+[SERVER] Source connected on mountpoint: /vrnom.mp3_autodj ...
+[SERVER] Source connected on mountpoint: /venom.mp3_autodj ...
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Source disconnected from /venom.mp3_autodj.
+[SERVER] Source connected on mountpoint: /venom.mp3_autodj ...
+=====================================================
+ Mini Icecast Server is LIVE!
+ Port: 8000 | Max listeners/mount: 200
+ Per-IP rate limit: 60 conns / 10s
+ Source reconnect cooldown: 1.5s | Source auth: enabled
+=====================================================
+[SERVER] Source connected on mountpoint: /vrnom.mp3_autodj ...
+[SERVER] Source connected on mountpoint: /venom.mp3_autodj ...
+[SERVER] Source disconnected from /venom.mp3_autodj.
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /venom.mp3 | Active listeners: 1
+[SERVER] Source connected on mountpoint: /venom.mp3_autodj ...
+[SERVER] Listener connected (127.0.0.1) on /venom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Source disconnected from /venom.mp3_autodj.
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+=====================================================
+ Mini Icecast Server is LIVE!
+ Port: 8000 | Max listeners/mount: 200
+ Per-IP rate limit: 60 conns / 10s
+ Source reconnect cooldown: 1.5s | Source auth: enabled
+=====================================================
+[SERVER] Source connected on mountpoint: /vrnom.mp3_autodj ...
+[SERVER] Listener connected (127.0.0.1) on /bhjhb.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /bhjhb.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Source connected on mountpoint: /bhjhb.mp3_autodj ...
+[SERVER] Listener connected (127.0.0.1) on /bhjhb.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /bhjhb.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /bhjhb.mp3 | Active listeners: 1
+[SERVER] Source disconnected from /bhjhb.mp3_autodj.
+[SERVER] Source connected on mountpoint: /venom.mp3_autodj ...
+[SERVER] Listener connected (127.0.0.1) on /venom.mp3 | Active listeners: 1
+=====================================================
+ Mini Icecast Server is LIVE!
+ Port: 8000 | Max listeners/mount: 200
+ Per-IP rate limit: 60 conns / 10s
+ Source reconnect cooldown: 1.5s | Source auth: enabled
+=====================================================
+[SERVER] Source connected on mountpoint: /vrnom.mp3_autodj ...
+[SERVER] Source connected on mountpoint: /venom.mp3_autodj ...
+[SERVER] Listener connected (127.0.0.1) on /venom_s_radio.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /venom_s_radio.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /venom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 2
+[SERVER] Listener connected (127.0.0.1) on /venom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 2
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /venom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /venom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+=====================================================
+ Mini Icecast Server is LIVE!
+ Port: 8000 | Max listeners/mount: 200
+ Per-IP rate limit: 60 conns / 10s
+ Source reconnect cooldown: 1.5s | Source auth: enabled
+=====================================================
+[SERVER] Source connected on mountpoint: /vrnom.mp3_autodj ...
+[SERVER] Source connected on mountpoint: /venom.mp3_autodj ...
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Source disconnected from /venom.mp3_autodj.
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 2
+[SERVER] Source connected on mountpoint: /mmkmk.mp3_autodj ...
+[SERVER] Listener connected (127.0.0.1) on /mmkmk.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /mmkmk.mp3 | Active listeners: 1
+=====================================================
+ Mini Icecast Server is LIVE!
+ Port: 8000 | Max listeners/mount: 200
+ Per-IP rate limit: 60 conns / 10s
+ Source reconnect cooldown: 1.5s | Source auth: enabled
+=====================================================
+[SERVER] Source connected on mountpoint: /vrnom.mp3_autodj ...
+[SERVER] Source connected on mountpoint: /mmkmk.mp3_autodj ...
+=====================================================
+ Mini Icecast Server is LIVE!
+ Port: 8000 | Max listeners/mount: 200
+ Per-IP rate limit: 60 conns / 10s
+ Source reconnect cooldown: 1.5s | Source auth: enabled
+=====================================================
+[SERVER] Source connected on mountpoint: /vrnom.mp3_autodj ...
+[SERVER] Source connected on mountpoint: /mmkmk.mp3_autodj ...
+=====================================================
+ Mini Icecast Server is LIVE!
+ Port: 8000 | Max listeners/mount: 200
+ Per-IP rate limit: 60 conns / 10s
+ Source reconnect cooldown: 1.5s | Source auth: enabled
+=====================================================
+[SERVER] Source connected on mountpoint: /vrnom.mp3_autodj ...
+[SERVER] Source connected on mountpoint: /mmkmk.mp3_autodj ...
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Source disconnected from /vrnom.mp3_autodj.
+[SERVER] Source connected on mountpoint: /vrnom.mp3_autodj ...
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Source disconnected from /mmkmk.mp3_autodj.
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 2
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 2
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 2
+=====================================================
+ Mini Icecast Server is LIVE!
+ Port: 8000 | Bind Host: 127.0.0.1 | Configured Host: 127.0.0.1
+ Max listeners/mount: 200
+ Per-IP rate limit: 60 conns / 10s
+ Source reconnect cooldown: 1.5s | Source auth: enabled
+=====================================================
+[ThreadGuard] no cgroup pids limit detected, fallback cap=400, active threads=1
+=====================================================
+ Mini Icecast Server is LIVE!
+ Port: 8000 | Max listeners/mount: 200
+ Per-IP rate limit: 60 conns / 10s
+ Source reconnect cooldown: 1.5s | Source auth: enabled
+=====================================================
+[SERVER] Source connected on mountpoint: /vrnom.mp3_autodj ...
+[SERVER] Listener connected (127.0.0.1) on /vrnom.mp3 | Active listeners: 1
+=====================================================
+ Mini Icecast Server is LIVE!
+ Port: 8000 | Max listeners/mount: 200
+ Per-IP rate limit: 60 conns / 10s
+ Source reconnect cooldown: 1.5s | Source auth: enabled
+=====================================================
+[SERVER] Source connected on mountpoint: /testsmoke ...
+[SERVER] Listener connected (127.0.0.1) on /testsmoke | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /testsmoke | Active listeners: 2
+[SERVER] Source disconnected from /testsmoke.
+=====================================================
+ Mini Icecast Server is LIVE!
+ Port: 8000 | Max listeners/mount: 200
+ Per-IP rate limit: 60 conns / 10s
+ Source reconnect cooldown: 1.5s | Source auth: enabled
+=====================================================
+[SERVER] Source connected on mountpoint: /testsmoke ...
+[SERVER] Listener connected (127.0.0.1) on /testsmoke | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /testsmoke | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /testsmoke | Active listeners: 2
+[SERVER] Source disconnected from /testsmoke.
+=====================================================
+ Mini Icecast Server is LIVE!
+ Port: 8000 | Max listeners/mount: 200
+ Per-IP rate limit: 60 conns / 10s
+ Source reconnect cooldown: 1.5s | Source auth: enabled
+=====================================================
+[SERVER] Source connected on mountpoint: /testsmoke ...
+[SERVER] Listener connected (127.0.0.1) on /testsmoke | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /testsmoke | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /testsmoke | Active listeners: 2
+[SERVER] Source disconnected from /testsmoke.
+=====================================================
+ Mini Icecast Server is LIVE!
+ Port: 8000 | Max listeners/mount: 200
+ Per-IP rate limit: 60 conns / 10s
+ Source reconnect cooldown: 1.5s | Source auth: enabled
+=====================================================
+[SERVER] Source connected on mountpoint: /testsmoke ...
+[SERVER] Listener connected (127.0.0.1) on /testsmoke | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /testsmoke | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /testsmoke | Active listeners: 2
+[SERVER] Listener connected (127.0.0.1) on /testsmoke | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /testsmoke | Active listeners: 2
+[SERVER] Source disconnected from /testsmoke.
+=====================================================
+ Mini Icecast Server is LIVE!
+ Port: 8000 | Max listeners/mount: 200
+ Per-IP rate limit: 60 conns / 10s
+ Source reconnect cooldown: 1.5s | Source auth: enabled
+=====================================================
+[SERVER] Source connected on mountpoint: /testsmoke ...
+[SERVER] Listener connected (127.0.0.1) on /testsmoke | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /testsmoke | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /testsmoke | Active listeners: 2
+[SERVER] Listener connected (127.0.0.1) on /testsmoke | Active listeners: 1
+[SERVER] Listener connected (127.0.0.1) on /testsmoke | Active listeners: 2
+[SERVER] Source disconnected from /testsmoke.
+[SERVER] Source disconnected from /vrnom.mp3_autodj.
+[SERVER] Source connected on mountpoint: /vrnom.mp3_autodj ...
+[SERVER] Source disconnected from /vrnom.mp3_autodj.
+[SERVER] Source connected on mountpoint: /vrnom.mp3_autodj ...
+[SERVER] Source disconnected from /vrnom.mp3_autodj.
+[SERVER] Source connected on mountpoint: /vrnom.mp3_autodj ...
+[SERVER] Source disconnected from /vrnom.mp3_autodj.
+[SERVER] Source connected on mountpoint: /vrnom.mp3_autodj ...
+[SERVER] Source disconnected from /vrnom.mp3_autodj.
+[SERVER] Source connected on mountpoint: /vrnom.mp3_autodj ...
+[SERVER] Source disconnected from /vrnom.mp3_autodj.
+[SERVER] Source connected on mountpoint: /vrnom.mp3_autodj ...
+[SERVER] Source disconnected from /vrnom.mp3_autodj.
+[SERVER] Source connected on mountpoint: /vrnom.mp3_autodj ...
+[SERVER] Source disconnected from /vrnom.mp3_autodj.
+[SERVER] Source connected on mountpoint: /vrnom.mp3_autodj ...
+[SERVER] Source disconnected from /vrnom.mp3_autodj.
+[SERVER] Source connected on mountpoint: /vrnom.mp3_autodj ...
+[SERVER] Source disconnected from /vrnom.mp3_autodj.
+[SERVER] Source connected on mountpoint: /vrnom.mp3_autodj ...
+[SERVER] Source disconnected from /vrnom.mp3_autodj.
+[SERVER] Source connected on mountpoint: /vrnom.mp3_autodj ...
+[SERVER] Source disconnected from /vrnom.mp3_autodj.
+[SERVER] Source connected on mountpoint: /vrnom.mp3_autodj ...
+[SERVER] Source disconnected from /vrnom.mp3_autodj.
+[SERVER] Source connected on mountpoint: /vrnom.mp3_autodj ...
+[SERVER] Source disconnected from /vrnom.mp3_autodj.
+[SERVER] Source connected on mountpoint: /vrnom.mp3_autodj ...
+[SERVER] Source disconnected from /vrnom.mp3_autodj.
+[SERVER] Source connected on mountpoint: /vrnom.mp3_autodj ...
+[SERVER] Source disconnected from /vrnom.mp3_autodj.
+[SERVER] Source connected on mountpoint: /vrnom.mp3_autodj ...
+[SERVER] Source disconnected from /vrnom.mp3_autodj.
+[SERVER] Source connected on mountpoint: /vrnom.mp3_autodj ...
+[SERVER] Source disconnected from /vrnom.mp3_autodj.
+[SERVER] Source connected on mountpoint: /vrnom.mp3_autodj ...

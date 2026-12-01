@@ -1,0 +1,133 @@
+[aost#0:0/libmp3lame @ 00000248fa0dddc0] Error submitting a packet to the muxer: Error number -10054 occurred
+    Last message repeated 1 times
+[out#0/mp3 @ 00000248fa051b40] Error muxing a packet
+[out#0/mp3 @ 00000248fa051b40] Task finished with error code: -10054 (Error number -10054 occurred)
+[out#0/mp3 @ 00000248fa051b40] Terminating thread with return code -10054 (Error number -10054 occurred)
+[out#0/mp3 @ 00000248fa051b40] Error writing trailer: Error number -10054 occurred
+[out#0/mp3 @ 00000248fa051b40] Error closing file: Error number -10054 occurred
+[aost#0:0/libmp3lame @ 00000204b7e02c40] Error submitting a packet to the muxer: Error number -10053 occurred
+    Last message repeated 1 times
+[out#0/mp3 @ 00000204b7d838c0] Error muxing a packet
+[out#0/mp3 @ 00000204b7d838c0] Task finished with error code: -10053 (Error number -10053 occurred)
+[out#0/mp3 @ 00000204b7d838c0] Terminating thread with return code -10053 (Error number -10053 occurred)
+[out#0/mp3 @ 00000204b7d838c0] Error writing trailer: Error number -10053 occurred
+[out#0/mp3 @ 00000204b7d838c0] Error closing file: Error number -10053 occurred
+[aost#0:0/libmp3lame @ 000002689cbe2f40] Error submitting a packet to the muxer: Error number -10053 occurred
+    Last message repeated 1 times
+[out#0/mp3 @ 000002689cb548c0] Error muxing a packet
+[out#0/mp3 @ 000002689cb548c0] Task finished with error code: -10053 (Error number -10053 occurred)
+[out#0/mp3 @ 000002689cb548c0] Terminating thread with return code -10053 (Error number -10053 occurred)
+[out#0/mp3 @ 000002689cb548c0] Error writing trailer: Error number -10053 occurred
+[out#0/mp3 @ 000002689cb548c0] Error closing file: Error number -10053 occurred
+[aost#0:0/libmp3lame @ 000001832ee0a380] Error submitting a packet to the muxer: Error number -10053 occurred
+    Last message repeated 1 times
+[out#0/mp3 @ 000001832ed85700] Error muxing a packet
+[out#0/mp3 @ 000001832ed85700] Task finished with error code: -10053 (Error number -10053 occurred)
+[out#0/mp3 @ 000001832ed85700] Terminating thread with return code -10053 (Error number -10053 occurred)
+[out#0/mp3 @ 000001832ed85700] Error writing trailer: Error number -10053 occurred
+[out#0/mp3 @ 000001832ed85700] Error closing file: Error number -10053 occurred
+[aost#0:0/libmp3lame @ 0000013165883b80] Error submitting a packet to the muxer: Error number -10053 occurred
+    Last message repeated 1 times
+[out#0/mp3 @ 00000131657f5200] Error muxing a packet
+[out#0/mp3 @ 00000131657f5200] Task finished with error code: -10053 (Error number -10053 occurred)
+[out#0/mp3 @ 00000131657f5200] Terminating thread with return code -10053 (Error number -10053 occurred)
+[out#0/mp3 @ 00000131657f5200] Error writing trailer: Error number -10053 occurred
+[out#0/mp3 @ 00000131657f5200] Error closing file: Error number -10053 occurred
+[aost#0:0/libmp3lame @ 00000166297d33c0] Error submitting a packet to the muxer: Error number -10053 occurred
+    Last message repeated 1 times
+[out#0/mp3 @ 0000016629743180] Error muxing a packet
+[out#0/mp3 @ 0000016629743180] Task finished with error code: -10053 (Error number -10053 occurred)
+[out#0/mp3 @ 0000016629743180] Terminating thread with return code -10053 (Error number -10053 occurred)
+[out#0/mp3 @ 0000016629743180] Error writing trailer: Error number -10053 occurred
+[out#0/mp3 @ 0000016629743180] Error closing file: Error number -10053 occurred
+[aost#0:0/libmp3lame @ 000001d0109c7e00] Error submitting a packet to the muxer: Error number -10053 occurred
+    Last message repeated 1 times
+[out#0/mp3 @ 000001d010942d40] Error muxing a packet
+[out#0/mp3 @ 000001d010942d40] Task finished with error code: -10053 (Error number -10053 occurred)
+[out#0/mp3 @ 000001d010942d40] Terminating thread with return code -10053 (Error number -10053 occurred)
+[out#0/mp3 @ 000001d010942d40] Error writing trailer: Error number -10053 occurred
+[out#0/mp3 @ 000001d010942d40] Error closing file: Error number -10053 occurred
+[aost#0:0/libmp3lame @ 000002153c4c8c80] Error submitting a packet to the muxer: Error number -10053 occurred
+    Last message repeated 1 times
+[out#0/mp3 @ 000002153c442100] Error muxing a packet
+[out#0/mp3 @ 000002153c442100] Task finished with error code: -10053 (Error number -10053 occurred)
+[out#0/mp3 @ 000002153c442100] Terminating thread with return code -10053 (Error number -10053 occurred)
+[out#0/mp3 @ 000002153c442100] Error writing trailer: Error number -10053 occurred
+[out#0/mp3 @ 000002153c442100] Error closing file: Error number -10053 occurred
+[aost#0:0/libmp3lame @ 00000217a5cbf780] Error submitting a packet to the muxer: Error number -10053 occurred
+    Last message repeated 1 times
+[out#0/mp3 @ 00000217a5c44e40] Error muxing a packet
+[out#0/mp3 @ 00000217a5c44e40] Task finished with error code: -10053 (Error number -10053 occurred)
+[out#0/mp3 @ 00000217a5c44e40] Terminating thread with return code -10053 (Error number -10053 occurred)
+[out#0/mp3 @ 00000217a5c44e40] Error writing trailer: Error number -10053 occurred
+[out#0/mp3 @ 00000217a5c44e40] Error closing file: Error number -10053 occurred
+[aost#0:0/libmp3lame @ 000001f3cae23400] Error submitting a packet to the muxer: Error number -10053 occurred
+    Last message repeated 1 times
+[out#0/mp3 @ 000001f3cad934c0] Error muxing a packet
+[out#0/mp3 @ 000001f3cad934c0] Task finished with error code: -10053 (Error number -10053 occurred)
+[out#0/mp3 @ 000001f3cad934c0] Terminating thread with return code -10053 (Error number -10053 occurred)
+[out#0/mp3 @ 000001f3cad934c0] Error writing trailer: Error number -10053 occurred
+[out#0/mp3 @ 000001f3cad934c0] Error closing file: Error number -10053 occurred
+[aost#0:0/libmp3lame @ 00000210076763c0] Error submitting a packet to the muxer: Error number -10053 occurred
+    Last message repeated 1 times
+[out#0/mp3 @ 00000210075e6680] Error muxing a packet
+[out#0/mp3 @ 00000210075e6680] Task finished with error code: -10053 (Error number -10053 occurred)
+[out#0/mp3 @ 00000210075e6680] Terminating thread with return code -10053 (Error number -10053 occurred)
+[out#0/mp3 @ 00000210075e6680] Error writing trailer: Error number -10053 occurred
+[out#0/mp3 @ 00000210075e6680] Error closing file: Error number -10053 occurred
+[aost#0:0/libmp3lame @ 000001fc11a4a540] Error submitting a packet to the muxer: Error number -10053 occurred
+    Last message repeated 1 times
+[out#0/mp3 @ 000001fc119c3380] Error muxing a packet
+[out#0/mp3 @ 000001fc119c3380] Task finished with error code: -10053 (Error number -10053 occurred)
+[out#0/mp3 @ 000001fc119c3380] Terminating thread with return code -10053 (Error number -10053 occurred)
+[out#0/mp3 @ 000001fc119c3380] Error writing trailer: Error number -10053 occurred
+[out#0/mp3 @ 000001fc119c3380] Error closing file: Error number -10053 occurred
+[aost#0:0/libmp3lame @ 00000213ce641300] Error submitting a packet to the muxer: Error number -10053 occurred
+    Last message repeated 1 times
+[out#0/mp3 @ 00000213ce5b2c40] Error muxing a packet
+[out#0/mp3 @ 00000213ce5b2c40] Task finished with error code: -10053 (Error number -10053 occurred)
+[out#0/mp3 @ 00000213ce5b2c40] Terminating thread with return code -10053 (Error number -10053 occurred)
+[out#0/mp3 @ 00000213ce5b2c40] Error writing trailer: Error number -10053 occurred
+[out#0/mp3 @ 00000213ce5b2c40] Error closing file: Error number -10053 occurred
+[aost#0:0/libmp3lame @ 0000029fd62bcac0] Error submitting a packet to the muxer: Error number -10053 occurred
+    Last message repeated 1 times
+[out#0/mp3 @ 0000029fd6222440] Error muxing a packet
+[out#0/mp3 @ 0000029fd6222440] Task finished with error code: -10053 (Error number -10053 occurred)
+[out#0/mp3 @ 0000029fd6222440] Terminating thread with return code -10053 (Error number -10053 occurred)
+[out#0/mp3 @ 0000029fd6222440] Error writing trailer: Error number -10053 occurred
+[out#0/mp3 @ 0000029fd6222440] Error closing file: Error number -10053 occurred
+[aost#0:0/libmp3lame @ 000002b2a5454100] Error submitting a packet to the muxer: Error number -10053 occurred
+    Last message repeated 1 times
+[out#0/mp3 @ 000002b2a53c4dc0] Error muxing a packet
+[out#0/mp3 @ 000002b2a53c4dc0] Task finished with error code: -10053 (Error number -10053 occurred)
+[out#0/mp3 @ 000002b2a53c4dc0] Terminating thread with return code -10053 (Error number -10053 occurred)
+[out#0/mp3 @ 000002b2a53c4dc0] Error writing trailer: Error number -10053 occurred
+[out#0/mp3 @ 000002b2a53c4dc0] Error closing file: Error number -10053 occurred
+[aost#0:0/libmp3lame @ 000001ec342d3740] Error submitting a packet to the muxer: Error number -10053 occurred
+    Last message repeated 1 times
+[out#0/mp3 @ 000001ec34256600] Error muxing a packet
+[out#0/mp3 @ 000001ec34256600] Task finished with error code: -10053 (Error number -10053 occurred)
+[out#0/mp3 @ 000001ec34256600] Terminating thread with return code -10053 (Error number -10053 occurred)
+[out#0/mp3 @ 000001ec34256600] Error writing trailer: Error number -10053 occurred
+[out#0/mp3 @ 000001ec34256600] Error closing file: Error number -10053 occurred
+[aost#0:0/libmp3lame @ 0000013cdf4fc840] Error submitting a packet to the muxer: Error number -10053 occurred
+    Last message repeated 1 times
+[out#0/mp3 @ 0000013cdf4763c0] Error muxing a packet
+[out#0/mp3 @ 0000013cdf4763c0] Task finished with error code: -10053 (Error number -10053 occurred)
+[out#0/mp3 @ 0000013cdf4763c0] Terminating thread with return code -10053 (Error number -10053 occurred)
+[out#0/mp3 @ 0000013cdf4763c0] Error writing trailer: Error number -10053 occurred
+[out#0/mp3 @ 0000013cdf4763c0] Error closing file: Error number -10053 occurred
+[aost#0:0/libmp3lame @ 0000019c23006000] Error submitting a packet to the muxer: Error number -10053 occurred
+    Last message repeated 1 times
+[out#0/mp3 @ 0000019c22f77000] Error muxing a packet
+[out#0/mp3 @ 0000019c22f77000] Task finished with error code: -10053 (Error number -10053 occurred)
+[out#0/mp3 @ 0000019c22f77000] Terminating thread with return code -10053 (Error number -10053 occurred)
+[out#0/mp3 @ 0000019c22f77000] Error writing trailer: Error number -10053 occurred
+[out#0/mp3 @ 0000019c22f77000] Error closing file: Error number -10053 occurred
+[aost#0:0/libmp3lame @ 000001b0fa2914c0] Error submitting a packet to the muxer: Error number -10053 occurred
+    Last message repeated 1 times
+[out#0/mp3 @ 000001b0fa214000] Error muxing a packet
+[out#0/mp3 @ 000001b0fa214000] Task finished with error code: -10053 (Error number -10053 occurred)
+[out#0/mp3 @ 000001b0fa214000] Terminating thread with return code -10053 (Error number -10053 occurred)
+[out#0/mp3 @ 000001b0fa214000] Error writing trailer: Error number -10053 occurred
+[out#0/mp3 @ 000001b0fa214000] Error closing file: Error number -10053 occurred

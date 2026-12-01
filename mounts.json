@@ -1,0 +1,19 @@
+{
+    "/vrnom.mp3": {
+        "name": "Venom Beast Radio",
+        "station_name": "Venom Beast Radio",
+        "mount": "/vrnom.mp3",
+        "username": "source",
+        "password": "E9HvMf418x4Z",
+        "music_dir": "./music/stations/vrnom_mp3",
+        "stream_url": "http://127.0.0.1:8001/vrnom.mp3",
+        "broadcast_url": "icecast://source:E9HvMf418x4Z@127.0.0.1:8001/vrnom.mp3",
+        "relay_url": "http://198.244.189.86:8000/listen/pretend",
+        "is_playing": true,
+        "status": "playing",
+        "owner": "venom",
+        "created_at": "11-10-2026 11:12:29",
+        "bitrate": "128 kbps",
+        "format": "audio/mpeg"
+    }
+}
